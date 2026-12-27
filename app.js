@@ -422,7 +422,6 @@ $("askForm").addEventListener("submit", askReference);
     if (!window.matchMedia("(max-width: 860px)").matches) e.preventDefault();
   });
   backend.health().then((h0) => {
-    el.privacy.hidden = false;
     el.privacy.textContent = h0.static
       ? "Всё считается прямо в вашем браузере: текст состава, фото и профиль никуда не отправляются."
       : h0.stores_inputs
